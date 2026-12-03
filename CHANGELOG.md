@@ -1,5 +1,8 @@
 # Changelog
 
+> [!NOTE]
+> Starting with PrimeReact 11, the changelog is available at [primereact.dev/changelog](https://primereact.dev/changelog/). This file covers PrimeReact 10.x and earlier only.
+
 ## [10.9.9](https://github.com/primefaces/primereact/tree/10.9.9) (2026-08-27)
 
 [Full Changelog](https://github.com/primefaces/primereact/compare/10.9.8...10.9.9)

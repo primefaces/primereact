@@ -1,6 +1,5 @@
 import { DocComponent } from '@/components/doc/common/doccomponent';
 import { CSSLayerDoc } from '@/components/doc/tailwind/csslayerdoc';
-import { ExampleDoc } from '@/components/doc/tailwind/unstyledmode/exampledoc';
 import { SetupDoc } from '@/components/doc/tailwind/unstyledmode/setupdoc';
 
 const TailwindDemo = () => {
@@ -20,11 +19,6 @@ const TailwindDemo = () => {
                     id: 'setup',
                     label: 'Setup',
                     component: SetupDoc
-                },
-                {
-                    id: 'example',
-                    label: 'Example',
-                    component: ExampleDoc
                 }
             ]
         }

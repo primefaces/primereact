@@ -1,4 +1,3 @@
-import { ExampleDoc } from '@/components/doc/bulma/exampledoc';
 import { SetupDoc } from '@/components/doc/bulma/setupdoc';
 import { DocComponent } from '@/components/doc/common/doccomponent';
 
@@ -8,12 +7,6 @@ const BulmaDemo = () => {
             id: 'setup',
             label: 'Setup',
             component: SetupDoc
-        },
-
-        {
-            id: 'example',
-            label: 'Example',
-            component: ExampleDoc
         }
     ];
 

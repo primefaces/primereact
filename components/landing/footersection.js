@@ -33,11 +33,6 @@ const FooterSection = () => {
                                     Discord
                                 </a>
                             </li>
-                            <li className="mb-4">
-                                <Link href="/support">
-                                    <a className="text-secondary font-medium hover:text-primary transition-colors transition-duration-150">PRO Support</a>
-                                </Link>
-                            </li>
                         </ul>
                     </div>
                     <div className="w-6 lg:w-3 flex">
@@ -61,16 +56,6 @@ const FooterSection = () => {
                             <li className="mb-4">
                                 <a href="https://twitter.com/primereact" className="text-secondary font-medium hover:text-primary transition-colors transition-duration-150" target="_blank" rel="noopener noreferrer">
                                     Twitter
-                                </a>
-                            </li>
-                            <li className="mb-4">
-                                <a href="https://www.primefaces.org/newsletter" className="text-secondary font-medium hover:text-primary transition-colors transition-duration-150" target="_blank" rel="noopener noreferrer">
-                                    Newsletter
-                                </a>
-                            </li>
-                            <li className="mb-4">
-                                <a href="https://gear.primefaces.org/" className="text-secondary font-medium hover:text-primary transition-colors transition-duration-150" target="_blank" rel="noopener noreferrer">
-                                    PrimeGear
                                 </a>
                             </li>
                             <li className="mb-4">

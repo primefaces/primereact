@@ -9,13 +9,13 @@ export default function Topbar(props) {
     const versions = [
         {
             name: 'v11',
-            version: '11.0.0',
-            url: 'https://v11.primereact.org'
+            version: '11.x',
+            url: 'https://primereact.dev'
         },
         {
             name: `v${pkg.version.split('.')[0]}`,
             version: pkg.version,
-            url: 'https://www.primereact.org'
+            url: 'https://v10.primereact.org/'
         },
         {
             name: 'v9',

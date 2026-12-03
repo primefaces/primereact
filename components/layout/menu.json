@@ -11,10 +11,6 @@
                 {
                     "name": "Configuration",
                     "to": "/configuration"
-                },
-                {
-                    "name": "Playground",
-                    "to": "/playground"
                 }
             ]
         },
@@ -503,7 +499,7 @@
         {
             "name": "Figma UI Kit",
             "icon": "pi pi-pencil",
-            "to": "/uikit"
+            "href": "https://primeui.store/uikit"
         },
         {
             "name": "Icons",
@@ -511,8 +507,7 @@
             "children": [
                 {
                     "name": "Prime Icons",
-                    "to": "/icons",
-                    "badge": "UPDATED"
+                    "to": "/icons"
                 },
                 {
                     "name": "Custom Icons",
@@ -629,10 +624,9 @@
             "to": "/templates"
         },
         {
-            "name": "New PrimeBlocks",
+            "name": "PrimeBlocks",
             "icon": "pi pi-server",
-            "href": "https://primeblocks.org",
-            "badge": "Soon"
+            "href": "https://primeblocks.dev"
         },
         {
             "name": "PrimeFlex CSS",
@@ -670,17 +664,8 @@
                 {
                     "name": "Forum",
                     "href": "https://github.com/orgs/primefaces/discussions"
-                },
-                {
-                    "name": "PRO Support",
-                    "to": "/support"
                 }
             ]
-        },
-        {
-            "name": "Contribution",
-            "to": "/contribution",
-            "icon": "pi pi-users"
         },
         {
             "name": "Discover",
@@ -688,11 +673,7 @@
             "children": [
                 {
                     "name": "About Us",
-                    "to": "/team"
-                },
-                {
-                    "name": "Roadmap",
-                    "to": "/roadmap"
+                    "href": "https://primeui.dev/company"
                 },
                 {
                     "name": "Source Code",
@@ -709,14 +690,6 @@
                 {
                     "name": "Twitter",
                     "href": "https://twitter.com/primereact?lang=en"
-                },
-                {
-                    "name": "Newsletter",
-                    "href": "https://www.primefaces.org/newsletter"
-                },
-                {
-                    "name": "PrimeGear",
-                    "href": "https://gear.primefaces.org"
                 }
             ]
         }
